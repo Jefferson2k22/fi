@@ -4,60 +4,75 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CyberDOP - Exchange Matrix</title>
+
   <link rel="stylesheet" href="./style.css">
-  <!-- ApexCharts CDN -->
+
+  <!-- ApexCharts (IMPORTANTE: antes de main.js) -->
   <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
-  <!-- FontAwesome para íconos -->
+
+  <!-- FontAwesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
 
   <!-- Navbar -->
   <nav class="navbar">
     <div class="logo">CYBER<span>DOP</span></div>
     <div class="profile-container" id="open-modal">
-      <img src="https://avatars.githubusercontent.com/u/9919?s=200&v=4" alt="Perfil" class="profile-pic">
+      <img src="https://avatars.githubusercontent.com/u/9919?s=200&v=4" class="profile-pic">
       <span class="status-dot"></span>
     </div>
   </nav>
 
   <main>
-    <!-- Calculador Maestro -->
+
+    <!-- Calculador -->
     <section class="calculator-section neon-box">
       <h2><i class="fa-solid fa-calculator"></i> Calculador Maestro</h2>
+
       <div class="calc-grid">
         <input type="number" id="amount" placeholder="Cantidad" value="1">
-        <select id="from-currency">
-          <option value="USD">USD - Dólar</option>
-        </select>
-        <span class="swap-icon"><i class="fa-solid fa-arrow-right-arrow-left"></i></span>
-        <select id="to-currency">
-          <option value="DOP" selected>DOP - Peso Dom.</option>
-        </select>
+
+        <select id="from-currency"></select>
+
+        <span class="swap-icon">
+          <i class="fa-solid fa-arrow-right-arrow-left"></i>
+        </span>
+
+        <select id="to-currency"></select>
       </div>
+
       <div class="calc-result" id="calc-result">0.00 DOP</div>
     </section>
 
-    <!-- Tarjetas de Monedas (Grid) -->
-    <section class="dashboard" id="dashboard">
-      <!-- Las tarjetas se inyectarán con JS -->
-    </section>
+    <!-- Dashboard -->
+    <section class="dashboard" id="dashboard"></section>
 
-    <!-- Gráfico de 6 meses -->
+    <!-- Chart -->
     <section class="chart-section neon-box">
-      <h2><i class="fa-solid fa-chart-line"></i> Tendencia USD/DOP (6 Meses)</h2>
+      <h2><i class="fa-solid fa-chart-line"></i> Tendencia USD/DOP</h2>
       <div id="chart"></div>
     </section>
+
   </main>
 
-  <!-- Modal Profesional -->
+  <!-- Modal -->
   <div class="modal-overlay" id="modal">
     <div class="modal-content neon-box">
-      <button class="close-btn" id="close-modal"><i class="fa-solid fa-xmark"></i></button>
-      <img src="https://avatars.githubusercontent.com/u/9919?s=200&v=4" alt="Perfil" class="modal-pic">
-      <h2>Tu Nombre / Dev</h2>
-      <p class="bio">Desarrollador Frontend especializado en interfaces interactivas y consumo de APIs financieras. Amante del estilo Cyberpunk y el alto rendimiento.</p>
-      
+
+      <button class="close-btn" id="close-modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <img src="https://avatars.githubusercontent.com/u/9919?s=200&v=4" class="modal-pic">
+
+      <h2>Jefferson Jimenez</h2>
+
+      <p class="bio">
+        Desarrollador Frontend enfocado en apps financieras modernas con estilo cyberpunk.
+      </p>
+
       <div class="tech-stack">
         <span class="tech-badge">HTML5</span>
         <span class="tech-badge">CSS3</span>
@@ -66,14 +81,11 @@
         <span class="tech-badge">ApexCharts</span>
       </div>
 
-      <div class="social-icons">
-        <a href="#"><i class="fa-brands fa-github"></i></a>
-        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-        <a href="#"><i class="fa-solid fa-globe"></i></a>
-      </div>
     </div>
   </div>
 
-  <script type="module" src="./main.js"></script>
+  <!-- IMPORTANTE: SOLO UN SCRIPT -->
+  <script type="module" src="/main.js"></script>
+
 </body>
 </html>
